@@ -1,0 +1,288 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BF1000010000000000000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF2000010000000000000001 /* AppDelegate.swift */; };
+		BF1000020000000000000001 /* AccessibilityPermission.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF2000020000000000000001 /* AccessibilityPermission.swift */; };
+		BF1000030000000000000001 /* StatusItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF2000030000000000000001 /* StatusItem.swift */; };
+		BF1000040000000000000001 /* EventTap.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF2000040000000000000001 /* EventTap.swift */; };
+		BF1000050000000000000001 /* Support.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF2000050000000000000001 /* Support.swift */; };
+		BF1000060000000000000001 /* UniversalBackForwardTransformer.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF2000060000000000000001 /* UniversalBackForwardTransformer.swift */; };
+		BF1000070000000000000001 /* GestureEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF2000070000000000000001 /* GestureEvent.swift */; };
+		BF1000080000000000000001 /* GestureEvent+NavigationSwipe.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF2000080000000000000001 /* GestureEvent+NavigationSwipe.swift */; };
+		BF1000090000000000000001 /* CGEventField+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF2000090000000000000001 /* CGEventField+Extensions.swift */; };
+		BF10000A0000000000000001 /* CGEventType+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF20000A0000000000000001 /* CGEventType+Extensions.swift */; };
+		BF10000B0000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BF20000B0000000000000001 /* Assets.xcassets */; };
+		BF10000C0000000000000001 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF20000E0000000000000001 /* main.swift */; };
+		BF10000D0000000000000001 /* EventThread.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF20000F0000000000000001 /* EventThread.swift */; };
+		BF10000E0000000000000001 /* MiSilentMouseMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF2000100000000000000001 /* MiSilentMouseMonitor.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		BF2000010000000000000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		BF2000020000000000000001 /* AccessibilityPermission.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityPermission.swift; sourceTree = "<group>"; };
+		BF2000030000000000000001 /* StatusItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusItem.swift; sourceTree = "<group>"; };
+		BF2000040000000000000001 /* EventTap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventTap.swift; sourceTree = "<group>"; };
+		BF2000050000000000000001 /* Support.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Support.swift; sourceTree = "<group>"; };
+		BF2000060000000000000001 /* UniversalBackForwardTransformer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniversalBackForwardTransformer.swift; sourceTree = "<group>"; };
+		BF2000070000000000000001 /* GestureEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = GestureEvent.swift; path = BackForwardMouse/GestureKit/GestureEvent.swift; sourceTree = SOURCE_ROOT; };
+		BF2000080000000000000001 /* GestureEvent+NavigationSwipe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GestureEvent+NavigationSwipe.swift"; path = "BackForwardMouse/GestureKit/GestureEvent+NavigationSwipe.swift"; sourceTree = SOURCE_ROOT; };
+		BF2000090000000000000001 /* CGEventField+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CGEventField+Extensions.swift"; path = "BackForwardMouse/GestureKit/CGEventField+Extensions.swift"; sourceTree = SOURCE_ROOT; };
+		BF20000A0000000000000001 /* CGEventType+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CGEventType+Extensions.swift"; path = "BackForwardMouse/GestureKit/CGEventType+Extensions.swift"; sourceTree = SOURCE_ROOT; };
+		BF20000B0000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = BackForwardMouse/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		BF20000C0000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BF20000D0000000000000001 /* BackForward Mouse.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "BackForward Mouse.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BF20000E0000000000000001 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		BF20000F0000000000000001 /* EventThread.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventThread.swift; sourceTree = "<group>"; };
+		BF2000100000000000000001 /* MiSilentMouseMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiSilentMouseMonitor.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BF3000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BF4000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				BF4000020000000000000001 /* BackForwardMouse */,
+				BF4000030000000000000001 /* Original GestureKit */,
+				BF20000B0000000000000001 /* Assets.xcassets */,
+				BF4000040000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BF4000020000000000000001 /* BackForwardMouse */ = {
+			isa = PBXGroup;
+			children = (
+				BF2000010000000000000001 /* AppDelegate.swift */,
+				BF20000E0000000000000001 /* main.swift */,
+				BF2000020000000000000001 /* AccessibilityPermission.swift */,
+				BF2000030000000000000001 /* StatusItem.swift */,
+				BF2000040000000000000001 /* EventTap.swift */,
+				BF20000F0000000000000001 /* EventThread.swift */,
+				BF2000100000000000000001 /* MiSilentMouseMonitor.swift */,
+				BF2000050000000000000001 /* Support.swift */,
+				BF2000060000000000000001 /* UniversalBackForwardTransformer.swift */,
+				BF20000C0000000000000001 /* Info.plist */,
+			);
+			path = BackForwardMouse;
+			sourceTree = "<group>";
+		};
+		BF4000030000000000000001 /* Original GestureKit */ = {
+			isa = PBXGroup;
+			children = (
+				BF2000070000000000000001 /* GestureEvent.swift */,
+				BF2000080000000000000001 /* GestureEvent+NavigationSwipe.swift */,
+				BF2000090000000000000001 /* CGEventField+Extensions.swift */,
+				BF20000A0000000000000001 /* CGEventType+Extensions.swift */,
+			);
+			name = "Original GestureKit";
+			sourceTree = "<group>";
+		};
+		BF4000040000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BF20000D0000000000000001 /* BackForward Mouse.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BF5000010000000000000001 /* BackForwardMouse */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BF9000020000000000000001 /* Build configuration list for PBXNativeTarget "BackForwardMouse" */;
+			buildPhases = (
+				BF3000020000000000000001 /* Sources */,
+				BF3000010000000000000001 /* Frameworks */,
+				BF3000030000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BackForwardMouse;
+			productName = "BackForward Mouse";
+			productReference = BF20000D0000000000000001 /* BackForward Mouse.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BF6000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					BF5000010000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = BF9000010000000000000001 /* Build configuration list for PBXProject "BackForwardMouse" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BF4000010000000000000001;
+			productRefGroup = BF4000040000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BF5000010000000000000001 /* BackForwardMouse */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BF3000030000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF10000B0000000000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BF3000020000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF1000010000000000000001 /* AppDelegate.swift in Sources */,
+				BF10000C0000000000000001 /* main.swift in Sources */,
+				BF1000020000000000000001 /* AccessibilityPermission.swift in Sources */,
+				BF1000030000000000000001 /* StatusItem.swift in Sources */,
+				BF1000040000000000000001 /* EventTap.swift in Sources */,
+				BF10000D0000000000000001 /* EventThread.swift in Sources */,
+				BF10000E0000000000000001 /* MiSilentMouseMonitor.swift in Sources */,
+				BF1000050000000000000001 /* Support.swift in Sources */,
+				BF1000060000000000000001 /* UniversalBackForwardTransformer.swift in Sources */,
+				BF1000070000000000000001 /* GestureEvent.swift in Sources */,
+				BF1000080000000000000001 /* GestureEvent+NavigationSwipe.swift in Sources */,
+				BF1000090000000000000001 /* CGEventField+Extensions.swift in Sources */,
+				BF10000A0000000000000001 /* CGEventType+Extensions.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		BF8000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		BF8000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		BF8000030000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BackForwardMouse/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.backforwardmouse.app;
+				PRODUCT_NAME = "BackForward Mouse";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+			};
+			name = Debug;
+		};
+		BF8000040000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				CODE_SIGN_STYLE = Manual;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BackForwardMouse/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.backforwardmouse.app;
+				PRODUCT_NAME = "BackForward Mouse";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BF9000010000000000000001 /* Build configuration list for PBXProject "BackForwardMouse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BF8000010000000000000001 /* Debug */,
+				BF8000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BF9000020000000000000001 /* Build configuration list for PBXNativeTarget "BackForwardMouse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BF8000030000000000000001 /* Debug */,
+				BF8000040000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BF6000010000000000000001 /* Project object */;
+}
