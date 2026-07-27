@@ -1,6 +1,6 @@
 # BackForward Mouse
 
-A minimal macOS status bar app for Universal Back and Forward navigation with mouse side buttons. Current version: **1.0.7**.
+A minimal macOS status bar app for Universal Back and Forward navigation with mouse side buttons. Current version: **1.0.8**.
 
 - Side button `3`: Back
 - Side button `4`: Forward

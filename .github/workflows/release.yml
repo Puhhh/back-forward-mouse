@@ -1,0 +1,60 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  build-release:
+    name: Build and publish macOS app
+    runs-on: macos-14
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - name: Build release app
+        env:
+          DERIVED_DATA_PATH: ${{ runner.temp }}/BackForwardMouse
+        run: |
+          xcodebuild \
+            -project BackForwardMouse.xcodeproj \
+            -scheme BackForwardMouse \
+            -configuration Release \
+            -derivedDataPath "$DERIVED_DATA_PATH" \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
+      - name: Sign app ad hoc
+        env:
+          APP_PATH: ${{ runner.temp }}/BackForwardMouse/Build/Products/Release/BackForward Mouse.app
+        run: codesign --force --deep --sign - "$APP_PATH"
+
+      - name: Verify app signature
+        env:
+          APP_PATH: ${{ runner.temp }}/BackForwardMouse/Build/Products/Release/BackForward Mouse.app
+        run: codesign --verify --deep --strict --verbose=2 "$APP_PATH"
+
+      - name: Package app
+        env:
+          APP_PATH: ${{ runner.temp }}/BackForwardMouse/Build/Products/Release/BackForward Mouse.app
+        run: ditto -c -k --keepParent "$APP_PATH" BackForwardMouse.app.zip
+
+      - name: Publish GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG_NAME: ${{ github.ref_name }}
+        run: |
+          if gh release view "$TAG_NAME" >/dev/null 2>&1; then
+            gh release upload "$TAG_NAME" BackForwardMouse.app.zip --clobber
+          else
+            gh release create "$TAG_NAME" BackForwardMouse.app.zip \
+              --title "$TAG_NAME" \
+              --generate-notes
+          fi

@@ -5,6 +5,13 @@ import CoreGraphics
 import Foundation
 
 final class UniversalBackForwardTransformer: EventTransformer {
+    private static let supportedTargetBundlePatterns = [
+        "com.apple.*",
+        "com.binarynights.ForkLift*",
+        "org.mozilla.firefox",
+        "com.operasoftware.Opera",
+    ]
+
     enum Replacement: Equatable {
         case mouseButton(CGMouseButton)
         case navigationSwipe(NavigationSwipeDirection)
@@ -43,13 +50,27 @@ final class UniversalBackForwardTransformer: EventTransformer {
         }
     }
 
+    static func supportsTargetBundleIdentifier(_ bundleIdentifier: String?) -> Bool {
+        guard let bundleIdentifier else {
+            return false
+        }
+
+        return supportedTargetBundlePatterns.contains { pattern in
+            if pattern.hasSuffix("*") {
+                return bundleIdentifier.hasPrefix(String(pattern.dropLast()))
+            }
+            return bundleIdentifier == pattern
+        }
+    }
+
     static func replacement(
         for mouseButton: CGMouseButton,
         universalBackForward: Scheme.Buttons.UniversalBackForward?,
-        targetBundleIdentifier _: String?
+        targetBundleIdentifier: String?
     ) -> Replacement {
         guard let universalBackForward,
-              interestedButtons(for: universalBackForward).contains(mouseButton) else {
+              interestedButtons(for: universalBackForward).contains(mouseButton),
+              supportsTargetBundleIdentifier(targetBundleIdentifier) else {
             return .mouseButton(mouseButton)
         }
 
@@ -101,7 +122,7 @@ final class UniversalBackForwardTransformer: EventTransformer {
         guard case let .navigationSwipe(direction) = Self.replacement(
             for: mouseButton,
             universalBackForward: universalBackForward,
-            targetBundleIdentifier: nil
+            targetBundleIdentifier: view.targetPid?.bundleIdentifier
         ) else {
             return event
         }
